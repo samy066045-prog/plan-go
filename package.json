@@ -1,0 +1,12 @@
+{
+  "name": "plan-app",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute plan-app-db --remote --file=schema.sql",
+    "db:init:local": "wrangler d1 execute plan-app-db --local --file=schema.sql"
+  },
+  "devDependencies": { "wrangler": "^4" }
+}
