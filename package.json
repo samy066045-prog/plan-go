@@ -1,0 +1,14 @@
+{
+  "name": "plan-app",
+  "version": "1.0.0",
+  "description": "Meals, notes and workout planner",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "express": "^5.1.0" },
+  "devDependencies": { "wrangler": "^4" }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "plan-notes",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "durable_objects": {
+    "bindings": [{ "name": "PLAN_DB", "class_name": "PlanDB" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PlanDB"] }]
+}
